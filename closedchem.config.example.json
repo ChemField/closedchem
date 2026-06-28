@@ -1,0 +1,35 @@
+{
+  "closedchem": {
+    "node_name": "local-closedchem-node",
+    "mode": "local-only",
+    "openchem_upstream": {
+      "enabled": true,
+      "repository": "https://github.com/ChemField/openchem.git",
+      "branch": "main",
+      "sync_direction": "openchem-to-closedchem-only"
+    },
+    "closed_p2p": {
+      "enabled": false,
+      "join_policy": "explicit-opt-in",
+      "peer_discovery": "disabled",
+      "peer_allowlist": [],
+      "transport": {
+        "require_encryption": true,
+        "require_peer_identity": true
+      }
+    },
+    "export_policy": {
+      "export_to_openchem": false,
+      "export_private_process_cards": false,
+      "export_peer_metadata": false,
+      "require_human_publication_review": true
+    },
+    "private_labels": [
+      "closedchem.private",
+      "lab.private",
+      "peer.private",
+      "operator.private"
+    ],
+    "operator_acknowledgement": "Closed P2P networking is disabled until this system is explicitly opted in."
+  }
+}
